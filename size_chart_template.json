@@ -1,0 +1,78 @@
+{
+  "sizes": ["XS", "S", "M", "L", "XL", "XXL"],
+  "base_size": "M",
+  "units": "cm",
+  "garment_type": "top",
+  "measurements": {
+    "XS": {
+      "chest_width": 42.0,
+      "waist_width": 35.0,
+      "shoulder_width": 36.0,
+      "sleeve_length": 58.0,
+      "body_length": 60.0,
+      "neck_width": 14.0,
+      "armhole_depth": 20.0
+    },
+    "S": {
+      "chest_width": 44.5,
+      "waist_width": 37.0,
+      "shoulder_width": 37.25,
+      "sleeve_length": 59.25,
+      "body_length": 61.5,
+      "neck_width": 14.5,
+      "armhole_depth": 20.6
+    },
+    "M": {
+      "chest_width": 47.0,
+      "waist_width": 39.0,
+      "shoulder_width": 38.5,
+      "sleeve_length": 60.5,
+      "body_length": 63.0,
+      "neck_width": 15.0,
+      "armhole_depth": 21.2
+    },
+    "L": {
+      "chest_width": 49.5,
+      "waist_width": 41.0,
+      "shoulder_width": 39.75,
+      "sleeve_length": 61.75,
+      "body_length": 64.5,
+      "neck_width": 15.5,
+      "armhole_depth": 21.8
+    },
+    "XL": {
+      "chest_width": 52.0,
+      "waist_width": 43.0,
+      "shoulder_width": 41.0,
+      "sleeve_length": 63.0,
+      "body_length": 66.0,
+      "neck_width": 16.0,
+      "armhole_depth": 22.4
+    },
+    "XXL": {
+      "chest_width": 54.5,
+      "waist_width": 45.0,
+      "shoulder_width": 42.25,
+      "sleeve_length": 64.25,
+      "body_length": 67.5,
+      "neck_width": 16.5,
+      "armhole_depth": 23.0
+    }
+  },
+  "_notes": {
+    "description": "Size chart template for tops/shirts",
+    "instructions": [
+      "Replace measurements with your retailer's actual values",
+      "All measurements should be in the same units (cm or inches)",
+      "chest_width, waist_width, hip_width are HALF measurements (pattern piece width)",
+      "For bottoms, use: waist_width, hip_width, inseam, outseam, front_rise, back_rise",
+      "For dresses, combine top + bottom measurements",
+      "Set base_size to whichever size ChatGarment used for the base pattern"
+    ],
+    "common_measurements": {
+      "tops": ["chest_width", "waist_width", "shoulder_width", "sleeve_length", "body_length", "neck_width", "armhole_depth"],
+      "bottoms": ["waist_width", "hip_width", "inseam", "outseam", "front_rise", "back_rise"],
+      "dresses": ["chest_width", "waist_width", "hip_width", "shoulder_width", "sleeve_length", "body_length"]
+    }
+  }
+}
